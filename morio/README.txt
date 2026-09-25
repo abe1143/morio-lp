@@ -16,6 +16,10 @@ MORIO — コーポレートサイト 公開用データ一式（多言語対応
     不動産イノベーション宣言.html  … 日本語（画像・フォント内包の単体完結ファイル）
     manifesto.en.html              … English
     manifesto.zh.html              … 简体中文
+  特別コラム「清水寺は、千年分の家賃を生んでいる」（THE STUMP から遷移）
+    the-stump-column-kiyomizu.html / .en.html / .zh.html
+  役割構成図（Orchestration）
+    orchestration.js               … トップの役割構成図アニメーション本体
   結晶化アニメーション（The Process）
     crystallization.html           … アニメーション単体ページ
     crystallization.js             … アニメーション本体（index.html と共有）
@@ -49,7 +53,20 @@ MORIO — コーポレートサイト 公開用データ一式（多言語対応
   すべて UTF-8 です。日本語ファイル名（不動産イノベーション宣言.html）を含むため、
   サーバーの文字コード設定が UTF-8 であることをご確認ください。
 
-■ 今回の更新内容（The Process / 結晶化アニメーション）※2026-06 追加
+■ 今回の更新内容（ポジショニング改訂）※2026-09 更新
+  ・メッセージ改訂：MORIOを「上位レイヤー」ではなく、これまで空いていた
+    「横断的な整合性を担う席（空席）」を埋める存在として再定義。全言語で文言差し替え。
+  ・役割構成図を刷新（orchestration.js）：設計・デザイン／開発事業者／運営管理の
+    3専門家を主役として上段に配置し、MORIO はそれを下から支えるプロデューサー層に。
+  ・用語統一：資産の生涯価値は「ALTV（Asset Lifetime Value）」に統一。
+    金融用語の LTV（Loan to Value）との混同を避けるため。
+    変数05は「NOI・IRR・LTV」→「NOI・IRR・資本構成」に変更。
+  ・セクション01にミッション「ALTVの最大化」を明記（日・英・中）。
+  ・差し替え対象：index.html / index.en.html / index.zh.html / orchestration.js
+    （ほか assets/ 一式は念のため全置換を推奨）
+  ・特別コラム（the-stump-column-kiyomizu.*）を新規追加。
+
+■ 過去の更新内容（The Process / 結晶化アニメーション）※2026-06 追加
   ・トップ（index.html）の STATEMENT 直後に「The Process」セクションを新設。
     「不動産プロデュース＝カオス（高エントロピー）を収斂させ、美しい結晶へ
     結晶化させるプロセス」を可視化したアニメーションを埋め込み。

@@ -1,9 +1,9 @@
 /* =========================================================================
    MORIO — Orchestration
-   The producer (MORIO) sits as the upper layer and orchestrates the three
-   hands the work was traditionally split across. Connectors draw down from
-   the hub; a baton-like pulse sweeps across them in rhythm; each hand lights
-   and its scattered fragments lock into order.
+   The three professional hands stand front of stage; the producer (MORIO)
+   is the stage beneath — a connective band that supports them. Connectors
+   rise from the band to each hand; a pulse sweeps up them in rhythm; each
+   hand lights and its scattered fragments lock into order.
    SVG connectors + DOM nodes. Plays its assembly once on scroll-in, then
    runs the orchestration sweep continuously. Reduced-motion → settled state.
    ========================================================================= */
@@ -85,13 +85,11 @@
     W = rr.width; H = rr.height;
     svg.setAttribute("viewBox", "0 0 " + W + " " + H);
     var hc = center(hub);
-    var hx = hc.x, hy = hc.bottom;       // emit from hub bottom-centre
+    var hy = hc.top;                     // emit from the top edge of the MORIO band
     conns.forEach(function (c, i) {
       var pc = center(players[i]);
-      var px = pc.x, py = pc.top;        // arrive at player top
-      var midY = (hy + py) / 2;
-      var d = "M " + hx + " " + hy +
-              " C " + hx + " " + (midY) + " " + px + " " + (midY) + " " + px + " " + py;
+      var px = pc.x, py = pc.bottom;     // arrive at player bottom — rising support
+      var d = "M " + px + " " + hy + " L " + px + " " + py;
       c.path.setAttribute("d", d);
       c.glow.setAttribute("d", d);
       c.len = c.path.getTotalLength();
