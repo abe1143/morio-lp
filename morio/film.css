@@ -1,0 +1,44 @@
+.film7{color:#fffaf2;background:#181713}
+.film7 video,.film7:after{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;pointer-events:none}
+.film7:after{content:"";background:linear-gradient(180deg,rgba(10,9,8,.5),rgba(10,9,8,.035) 21%,rgba(10,9,8,.04) 45%,rgba(10,9,8,.43) 74%,rgba(10,9,8,.64))}
+.motto7,.edge7{position:absolute;z-index:1;left:var(--pad);right:var(--pad);text-align:center}
+.motto7{bottom:17%;text-shadow:0 2px 24px #110f0d66}
+.motto7 h1{font:400 clamp(2.6rem,4.65vw,6.5rem)/1.16 Georgia,'Times New Roman',serif;text-transform:none;letter-spacing:-.038em}
+.motto7 em{font-weight:normal}
+.motto7 .signature{display:inline-block;color:inherit;font-size:clamp(.875rem,1.12vw,1.2rem);line-height:1.5;letter-spacing:-.01em;padding:.7rem .5rem;transition:opacity .4s}
+.motto7 .signature:hover,.edge7 a:hover{opacity:.7}
+.edge7{bottom:max(2.7svh,env(safe-area-inset-bottom));display:grid;grid-template-columns:1fr auto 1fr;align-items:center}
+.edge7 a{font:normal .75rem/1.4 var(--ui);letter-spacing:.15em;text-transform:uppercase;padding:15px 0;transition:opacity .4s;justify-self:start}
+.edge7 button:not([hidden]){display:flex;align-items:center;justify-self:end;justify-content:flex-end}
+.edge7 button span{display:block;width:10px;height:13px;border-style:solid;border-color:transparent transparent transparent currentColor;border-width:6.5px 0 6.5px 10px}
+.edge7 button.runs span{border-color:currentColor;border-width:0 2px}
+@media(max-aspect-ratio:4/5){
+ .film7:after{background:linear-gradient(180deg,#0a080873,transparent 26%,transparent 46%,#0e090649 64%,#100a067d 79%,#0d0b0ad9)}
+ .film7 video{object-position:54% center}
+ .motto7{bottom:16%}
+ .motto7 h1{font-size:9.2vw}
+ .motto7 .signature{font-size:.86rem;padding-top:.55rem}
+}
+@media(max-width:760px){
+ .edge7 a{font-size:.65rem;letter-spacing:.115em}
+ .motto7 h1{font-size:min(9.2vw,3.3rem)}
+}
+@media(max-height:540px) and (orientation:landscape){.motto7 h1{font-size:8svh}.motto7{bottom:13%}.edge7{bottom:1%}.motto7 .signature{padding:.4rem}}
+@media(prefers-reduced-motion:no-preference){
+ .motto7{animation:enter7 1.45s ease-out both}
+ @keyframes enter7{0%{opacity:0}100%{opacity:1}}
+}
+/* The words appear as the last shot settles on the painted surface. */
+.hours9 .motto7{bottom:auto;top:50%;transform:translateY(-50%);animation:none;opacity:0;transition:opacity .32s ease-in;pointer-events:none}
+.hours9:is(.last9,.still9) .motto7{opacity:1;transition:opacity .59s ease-out}
+.hours9.still9 .motto7{top:72%}
+.hours9 .edge7 a{grid-column:2;justify-self:center}
+.edge7 [data-play7]{grid-column:3;width:44px;height:44px}
+.edge7 .gallery9:not([hidden]){font:400 .75rem/1.4 var(--ui);text-transform:uppercase;letter-spacing:.15em;justify-self:center}
+.hours9:after{background:linear-gradient(180deg,#0d0a09ad,transparent 24%,transparent 70%,#100d0b9c)}
+.hours9:before{position:absolute;content:"";inset:0;z-index:1;background:#100b054d;pointer-events:none;opacity:0;transition:opacity .4s}
+.hours9:is(.last9,.still9):before{opacity:1}
+.hours9 .motto7,.hours9 .edge7{z-index:2}
+.hours9 video{object-position:50% 50%}
+@media(max-width:760px){.edge7 .gallery9:not([hidden]){font-size:.65rem;letter-spacing:.115em}}
+@media(prefers-reduced-motion:reduce){.hours9 .motto7{transition:none}}

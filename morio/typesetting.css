@@ -1,0 +1,59 @@
+#page :is(p,h1,h2,h3,.contents a,.f-text,.fine5,.coda6,.end12>span,.end5 small):is(:lang(ja),:lang(zh)){
+ line-break:strict;
+}
+#page :is(h1,h2,h3,.short14,.contents a>span,.f-text,.legend,.lead6 p,.end12>span,.stump p,.disclaimer,.opening5 p,.intro p,.j-window p,.window12 p,.interlude p,.reading p,.prose5 p,.longform p,.definition5 p,.coda6){
+ text-wrap:balance;
+}
+#page .copy p:not(.short14){text-wrap:pretty}
+#page .phrase14{display:inline-block;max-width:100%;vertical-align:baseline;white-space:normal;overflow-wrap:break-word;text-wrap:balance}
+#page .contents a>span{min-width:0}
+@media(max-width:700px){
+ #page .chapter-head h1{font-size:min(6vw,1.6rem)}
+ #page .copy h2{font-size:min(5.65vw,1.35em)}
+ #page .draft p{font-size:clamp(.94rem,4vw,1.1rem)}
+}
+#company dd,.index5 nav a small,.turn5 small,.why6 p{line-break:strict;text-wrap:balance}
+#page .chance14{display:flex;align-items:baseline;justify-content:space-between;gap:1em}
+.chance14 b{white-space:nowrap;font-weight:400}
+#page .dimensions14{margin-top:clamp(56px,6vw,115px);font:400 .86rem/1.8 var(--ui);letter-spacing:.06em}
+.dimensions14>div{display:flex;justify-content:space-between;border-color:#ffffff38}
+.dimensions14 dd{font-variant-numeric:tabular-nums}
+#page .dimensions14+.status{margin-top:1.2rem}
+.photobook>.frame+.f-pair,.photobook .f-night,.photobook .f-last{margin-top:var(--space)}
+#page .related14{padding-block:clamp(4rem,8vw,9rem)}
+#page .related14 .line{margin-top:0;font:400 clamp(1rem,2vw,1.8rem)/1.7 var(--book);letter-spacing:.025em}
+#page .work .intro h2{font-size:clamp(1.25rem,1.8vw,2rem)}
+#page .intro p,#page .interlude p,#page .window12 p,#page .j-window p{font-size:.95rem;letter-spacing:.055em;line-height:2}
+#page .interlude{text-align:center}
+#page .reading p{margin:2em 0}
+#page .stump .longform{padding-top:clamp(56px,8vw,136px)}
+#page .draft .study{cursor:zoom-in}
+@media(max-width:700px){
+ #page .copy h2{font-size:min(5.35vw,1.3rem)}
+ #page .reader.large .copy h2{font-size:1.16em}
+ #page .j-window>div{margin:44px 6% 0}
+ #page .j-window p{margin-top:.65rem}
+ #page .draft .study{width:100%}
+ #page .feature .serif{font-size:clamp(1.35rem,6.55vw,1.83rem)}
+ #page .reading p,#page .prose5 p,#page .longform p:not(.status){font-size:1rem;line-height:2.15;letter-spacing:.035em}
+}
+.why6 dl>div:first-child dd{text-wrap:balance}
+.why6 dd span{white-space:nowrap}
+.letter14{max-width:1420px;width:84%;margin:auto;display:grid;grid-template-columns:42fr 55fr;gap:6%;align-items:start;padding:clamp(170px,15vw,230px) 0 clamp(100px,13vw,220px)}
+.letter14 .heading14{position:sticky;top:18vh}
+.letter14 h1{margin-top:1.1em;font:400 clamp(1.6rem,2.45vw,2.8rem)/1.75 var(--book);letter-spacing:.04em}
+.letter14 h1 m-phrase{display:block!important}
+.body14{max-width:39em;font:400 clamp(1rem,1.2vw,1.16rem)/2.24 var(--book);letter-spacing:.04em}
+#page .body14 p{margin:0;text-wrap:pretty}
+.body14 m-phrase{white-space:pre-wrap!important}
+#page .body14 p+p{margin-top:1.3em}
+#page .body14 p:nth-child(5),#page .body14 p:nth-child(6){margin-top:2.6em}
+#page .body14 p:last-of-type{margin-top:2em}
+.signed14{margin-top:3.4rem;font:italic 1.24rem/1.3 Georgia,serif;letter-spacing:.005em}
+@media(max-width:980px){
+ .letter14{display:block;padding-top:140px;width:min(86%,38rem)}
+ .letter14 .heading14{position:static;margin-bottom:4rem}
+ .letter14 h1{font-size:clamp(1.38rem,6vw,2rem)}
+ .body14{line-height:2.08;letter-spacing:.02em}
+}
+@media(max-width:360px){.body14{font-size:.935rem}}

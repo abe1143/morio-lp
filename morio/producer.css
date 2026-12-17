@@ -1,0 +1,25 @@
+/* A project credit, independent of editorial authorship */
+#producer{scroll-margin-top:68px;padding:clamp(92px,9vw,170px) 0}
+.producer8{margin:auto;width:fit-content;display:grid;grid-template-columns:auto clamp(135px,13vw,186px);align-items:center;gap:clamp(66px,8vw,138px)}
+.producer8 h2{font:400 clamp(2rem,3.1vw,3.15rem)/1.13 var(--ui);letter-spacing:-.055em;text-transform:none;margin:.4em 0 .94em}
+.producer8 .portraiture{display:block;width:100%}
+.producer8 .portraiture img{height:auto;object-fit:contain;filter:none}
+.producer8 .portraiture:hover{opacity:.9}
+.producer8 .line{letter-spacing:.12em}
+.credit .eyebrow{display:block;font-size:.7rem;letter-spacing:.18em;margin-bottom:.65rem}
+.credit .signature{font-size:1.45rem}
+.foot5 a[href="#altv-scale"]{margin-left:0}
+.foot5{justify-content:flex-end}
+@media(max-width:760px){
+ #producer{padding:80px 0 96px;scroll-margin-top:58px}
+ .producer8{display:flex;flex-direction:column;gap:27px;text-align:center;width:90%}
+ .producer8 .portraiture{width:clamp(100px,29vw,132px);order:-1}
+ .producer8 h2{font-size:clamp(1.62rem,7.2vw,2.05rem);margin:.5em 0 .65em}
+ .producer8 .line,.producer8 .eyebrow{font-size:.7rem}
+ .motto7 h1{font-size:min(9.2vw,3.3rem)}
+}
+@media(max-height:540px) and (orientation:landscape){.motto7{bottom:22%}}
+.interval9{width:min(69vw,940px);margin:clamp(68px,8vw,132px) 0;position:relative;left:50%;transform:translateX(-50%);display:grid;grid-template-columns:1fr .75fr;gap:9%;align-items:start}
+.interval9 img{filter:grayscale(.82) sepia(.06) contrast(.97)}
+.interval9 img.pour{margin-top:68%;filter:grayscale(.91) sepia(.135) brightness(1.04)}
+@media(max-width:760px){.interval9{width:94vw;gap:5%}}

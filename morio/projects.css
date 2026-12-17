@@ -1,0 +1,77 @@
+/* Studies and past projects */
+.eyebrow .phase{display:inline-block;white-space:nowrap;margin-inline-start:.45em}
+img.arch-window{--sat:.47;--warm:.09;--light:.95;--range:.96}
+img:is(.gallery-light,.above,.cinema){--sat:.57;--warm:.04;--range:.97;--light:.97}
+img:is(.nanpeidai,.street12,.gym12,.rest12,.table12,.study12,.desk12,.kitchen12){--sat:.58;--warm:.055;--range:.96;--light:.975}
+#collection .grid .item[href="#concept"] .crop{aspect-ratio:4/5}
+.index12,.end12,.hd12{display:flex;align-items:center;justify-content:space-between;gap:1.5rem}
+.index12{margin:clamp(56px,7vw,120px) 0 0}
+#collection .index12 p{margin:0;width:auto;text-align:left}
+.index12 a,.end12 a{flex:none}
+#menu nav{font-size:clamp(1.5rem,min(7.35vw,4.85svh),5rem);line-height:1.32;padding:12px 0 22px}
+.folio12{width:min(88vw,1760px);margin:auto;padding-top:max(100px,12svh);display:grid;grid-template-columns:1fr min(46vw,59svh);align-items:center}
+.name12{padding-left:2vw}
+.name12 h1{font-size:clamp(2rem,4.64vw,6rem);margin:4.2vh 0 2vh;white-space:nowrap}
+.name12 p{font:400 clamp(1rem,1.44vw,1.5rem)/1.7 var(--book);letter-spacing:.095em}
+.name12 button{margin-top:6svh}
+.elevation12{display:block;cursor:zoom-in}
+.elevation12:hover{opacity:1}
+.concept img,.history12 img{height:auto}
+.window12,.pair12,.private12{display:grid;width:min(83vw,1480px);margin:clamp(94px,12vw,225px) auto;align-items:center;gap:9vw;grid-template-columns:1fr 1fr}
+.window12{grid-template-columns:1fr 1.16fr}
+.window12 p{font:1.05rem/2.3 var(--book);letter-spacing:.045em;max-width:24em;text-wrap:pretty}
+.screen12{background:#191815;color:var(--paper);padding:clamp(62px,9vw,155px) 0}
+.screen12 figure:first-child{width:min(87vw,1536px);margin:auto}
+.screen12 figure:last-child{width:min(63vw,1140px);margin:auto}
+.screen12 .interlude{max-width:27rem}
+.history12{padding-top:clamp(142px,13vw,216px)}
+.hd12,.front12,.end12{width:min(83vw,1536px);margin:auto}
+.hd12{margin-bottom:clamp(32px,4vw,72px);align-items:baseline}
+.hd12 h1{font-size:clamp(2.7rem,5.5vw,6.25rem)}
+.front12 img{aspect-ratio:1.75;object-position:50% 51%}
+.street12pair{width:min(47vw,860px);margin:9vw auto 11vw 9vw}
+.living12{width:min(100%,1920px);margin:auto}
+.living12 figcaption{margin-left:var(--pad)}
+.pair12{grid-template-columns:1.35fr .77fr;gap:6vw}
+.pair12 figure:last-child{margin-top:13vw}
+.night12{background:#171614;color:var(--paper);padding:9vw 0}
+.night12 .pair12{grid-template-columns:.75fr 1.45fr;margin:auto}
+.private12{grid-template-columns:1fr 1.15fr;gap:5vw}
+.private12 figure:first-child{margin-top:14vw}
+.end12{margin-bottom:8vw;font-size:.78rem;letter-spacing:.04em}
+@media(max-width:760px),(max-aspect-ratio:9/10){
+ .folio12{display:flex;flex-direction:column;gap:clamp(26px,4svh,50px);padding-top:max(82px,11svh);width:100%}
+ .name12{padding:0;text-align:center}
+ .name12 h1{font-size:min(10.5vw,4.25rem);margin:18px 0 9px}
+ .name12 p{font-size:1rem}
+ .name12 button.line{margin-top:12px;font-size:.68rem}
+ .name12 .eyebrow{font-size:.68rem}
+ .elevation12{width:min(88vw,51svh)}
+ .window12,.pair12,.private12{display:flex;flex-direction:column;gap:64px;width:87%;margin:88px auto}
+ .window12 p{font-size:1rem;line-height:2.15}
+ .window12 figure{width:75%;align-self:flex-start}
+ .screen12 figure:last-child{width:84%}
+ .screen12 .interlude{padding:65px 0}
+ .screen12 .interlude p{font-size:1rem}
+ .front12,.street12pair,.hd12,.end12{width:88%}
+ .history12{padding-top:108px}
+ .hd12{gap:12px}
+ .hd12 h1{font-size:7.3vw}
+ .hd12 button{font-size:.65rem;white-space:nowrap}
+ .front12 img{aspect-ratio:4/3}
+ .street12pair{margin:64px 6% 90px auto;width:70%}
+ .night12{padding:76px 0}
+ .private12 figure:first-child,.pair12 figure:last-child{margin-top:0}
+ .pair12 figure:last-child{width:76%;align-self:flex-end}
+ .night12 figure:first-child{width:72%;align-self:flex-start}
+ .night12 figure:last-child{width:100%}
+ .private12 figure:first-child{width:84%;align-self:flex-start}
+ .index12,.end12{flex-direction:column;text-align:center;gap:24px}
+ #collection .index12 p{text-align:center}
+ .end12{margin-bottom:74px}
+ .work figcaption{font-size:.675rem}
+}
+@media(max-width:760px) and (orientation:landscape){.elevation12{width:50vw}}
+
+
+@media(max-width:760px){.hd12{align-items:center}.hd12 button{flex:none}.hd12 h1{max-width:6em}}

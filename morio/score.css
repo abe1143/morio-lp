@@ -1,0 +1,14 @@
+/* Keep the cover's bottom row balanced. Elsewhere, keep sound with navigation. */
+.hours9 .edge7 [data-audio]:not([hidden]){
+ grid-column:1;justify-self:start;justify-content:flex-start;
+ font:400 .75rem/1.4 var(--ui);letter-spacing:.15em;text-transform:uppercase;
+ padding:15px 0;text-shadow:0 1px 12px #100e097a
+}
+body:has(.hours9,.cover) #bar:not(.scrolled) [data-audio]{display:none}
+#bar [data-audio]{min-height:44px;white-space:nowrap}
+@media(max-width:760px){
+ .hours9 .edge7 [data-audio]:not([hidden]){font-size:.65rem;letter-spacing:.115em}
+ #bar [data-audio]{font-size:.75rem}
+ #bar nav:last-child a{display:none}
+ body:has(.hours9,.cover) #bar:not(.scrolled) nav:last-child a{display:block}
+}
