@@ -216,13 +216,13 @@ header.away:not(:focus-within){transform:translateY(-105%)}
 .spread img{transition:transform 1s}
 .spread.second{grid-template-columns:1fr 1fr}
 
-.the-vertical .second{display:block;width:100%;max-width:none}
-.the-vertical .second figure:first-child figcaption{margin-left:8vw}
-.the-vertical .second figure:last-child{width:min(55vw,960px);margin-inline:auto}
+.project-02 .second{display:block;width:100%;max-width:none}
+.project-02 .second figure:first-child figcaption{margin-left:8vw}
+.project-02 .second figure:last-child{width:min(55vw,960px);margin-inline:auto}
 .enquire{text-align:center;margin-top:clamp(76px,8vw,160px)}
 .enquire .line{font-size:.875rem}
 .enquire .disclaimer{margin-top:32px}
-.jingumae-4 .interlude{padding-bottom:0}
+.project-01 .interlude{padding-bottom:0}
 .grid .item:nth-child(3){width:75%;justify-self:center}
 .grid .item:nth-child(3) .crop{aspect-ratio:1060/1484}
 .grid .item:nth-child(4){margin-top:16vw}
@@ -254,12 +254,12 @@ header.away:not(:focus-within){transform:translateY(-105%)}
  .intro p,.interlude p{font-size:1rem}
  .intro aside{text-align:left;margin-top:36px;line-height:2.05}
  .spread,.spread.second{display:flex;flex-direction:column;gap:68px}
- .spread figure:nth-child(n),.the-vertical .second figure:last-child{margin:0;width:100%}
+ .spread figure:nth-child(n),.project-02 .second figure:last-child{margin:0;width:100%}
  .spread figure:first-child{width:84%;align-self:flex-start}
  .second figure:nth-child(2){width:84%;align-self:flex-end}
- .the-vertical .second figure:nth-child(1){width:100%}
- .the-vertical .second figure:nth-child(1) img{height:51svh;object-position:55% center}
- .the-vertical .second figure:last-child{width:87%;align-self:center}
+ .project-02 .second figure:nth-child(1){width:100%}
+ .project-02 .second figure:nth-child(1) img{height:51svh;object-position:55% center}
+ .project-02 .second figure:last-child{width:87%;align-self:center}
  .notes .item:nth-child(2){width:78%;align-self:center}
  .notes .item:nth-child(2) .crop{aspect-ratio:.79}
 }

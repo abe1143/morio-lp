@@ -1,0 +1,54 @@
+/* Shared typography for the two linked essays. */
+.edition33{--measure:min(84%,88rem);--pause:clamp(6rem,10vw,12.5rem);font:400 clamp(1rem,1.18vw,1.25rem)/2.12 var(--book);letter-spacing:.045em}
+.edition33 p:lang(en){font:inherit;letter-spacing:.008em;line-height:1.78}
+.edition33 p+p{margin-top:1.45em}
+.edition33 h1{font-size:min(4.86vw,5.2rem);line-height:1.09;margin-bottom:.82em;letter-spacing:.005em}
+.edition33 h2{font-size:clamp(1.8rem,3.2vw,3.8rem);margin-bottom:.88em}
+.edition33 p.lead33{font:400 clamp(1.32rem,1.92vw,2.15rem)/1.78 var(--book);letter-spacing:.042em}
+.edition33 p.lead33:lang(en){letter-spacing:.007em;line-height:1.55}
+.edition33 .lead33+p{margin-top:1.8em}
+.pair33,.ny33{width:var(--measure);margin:auto}
+.pair33{display:grid;grid-template-columns:1fr 1.08fr;gap:7%;align-items:center}
+.first33{padding-top:clamp(8rem,11vw,14rem)}
+.first33 .plate-tree{aspect-ratio:1;height:auto}
+.first33 p{max-width:25em}
+.ny33{margin-block:var(--pause);border-top:1px solid #bdb7ac}
+.mast33,.ny33 figcaption{display:flex;justify-content:space-between;align-items:baseline}
+.mast33{margin-block:2.5rem 1.7rem}
+.mast33 h2{margin:0}
+.mast33 span{font-size:clamp(1.1rem,1.75vw,1.9rem);letter-spacing:.025em}
+.ny33 img{width:100%;height:auto}
+.ny33 figcaption,.ny33 small{font:400 .82rem/1.65 var(--ui);text-transform:none;letter-spacing:.03em;color:#575148}
+.ny33 figcaption{margin-top:.85rem}
+.ny33 figcaption a{border-bottom:1px solid}
+.question33{text-align:center;margin:clamp(4rem,6vw,7rem) auto 0}
+.question33 .lead33{margin:1em auto 0;max-width:30em}
+.tokyo33{grid-template-columns:1.28fr 1fr;margin-bottom:var(--pause)}
+.tokyo33 img{grid-area:1/1;aspect-ratio:1.1;height:auto;object-position:60% 50%}
+.tokyo33>div{grid-area:1/2}
+.night33{background:#1d1b18;color:var(--paper);padding:var(--pause) 0}
+.night33>div,.coda33{width:min(84%,40em);margin:auto;text-align:center}
+.night33 h2{font-size:clamp(1.6rem,4.4vw,5rem);margin-bottom:1.05em}
+.coda33{padding:var(--pause) 0}
+.edition33 :is(.coda33,.night33) p{max-width:33em;margin-inline:auto;text-wrap:balance}
+.coda33 .line{display:inline-block;margin-top:3rem;font-size:.875rem}
+.edition33 .turn5 span,.edition33 .turn5 .line{font:400 .875rem/1.6 var(--ui)}
+.edition33 .turn5 strong{font-size:clamp(1.4rem,3.4vw,4.1rem);line-height:1.15}
+@media(max-width:800px){
+ .edition33{--measure:88%;--pause:5.4rem;font-size:1rem;line-height:2.04;letter-spacing:.025em}
+ .edition33 h1{font-size:min(10.6vw,4rem)}
+ .edition33 p.lead33{font-size:clamp(1.14rem,5.1vw,1.56rem)}
+ .pair33{display:flex;flex-direction:column;align-items:stretch;gap:3.25rem}
+ .first33{padding-top:7rem}
+ .first33 img.plate-tree{aspect-ratio:1.5}
+ .ny33 small{display:none}
+ .ny33 figcaption{font-size:.8rem}
+ .mast33{margin:1.7rem 0 1.25rem}
+ .mast33 h2{font-size:6vw}
+ .mast33 span{font-size:4vw}
+ .question33{margin-top:3rem}
+ .tokyo33 img{aspect-ratio:1.17}
+ .edition33 .turn5 span,.edition33 .turn5 .line{font-size:.75rem}
+ .edition33 .turn5 strong{font-size:5.2vw}
+ .edition33 .turn5{gap:.6rem;width:88%}
+}

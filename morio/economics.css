@@ -1,0 +1,32 @@
+.section33,.volume33,.scarcity33>div{display:grid;align-items:center;width:var(--measure);margin:auto;grid-template-columns:1fr 1.26fr;gap:6.5%}
+.section33{padding-bottom:var(--pause)}
+.section33 h1{font-size:min(4.17vw,4.35rem)}
+.buildings33{display:grid;grid-template-columns:1fr 1fr;gap:6%}
+.buildings33 svg,.drawing33 svg{display:block;width:100%;height:auto}
+.buildings33 figure{margin:0}
+.buildings33 figcaption{font:400 .91rem/1.6 var(--ui);text-transform:none;letter-spacing:.03em;text-align:center}
+.buildings33 figcaption strong{display:block;font:400 clamp(1.35rem,2vw,2.2rem)/1.5 var(--book);margin:.48em auto .17em}
+.volume33{border-top:1px solid #c8c3b9;padding:clamp(4rem,6vw,8rem) 0 var(--pause);grid-template-columns:1.25fr 1fr}
+.volume33>div{grid-area:1/2}
+.volume33 figure{grid-area:1/1;text-align:center}
+.volume33 .room33{font:400 clamp(1.28rem,1.85vw,2.1rem)/1.5 var(--book);letter-spacing:.015em;text-transform:none;margin:1em auto}
+.choose33{display:flex;justify-content:center;gap:4%;font:400 1rem/1.4 var(--ui);letter-spacing:0}
+.choose33 button{border-block:1px solid transparent;color:#615c56;padding-inline:.35em}
+.choose33 button[aria-pressed=true],.choose33 button:hover{border-bottom-color:currentColor;color:var(--black)}
+.key33{font:.875rem/1.65 var(--ui);letter-spacing:.012em;color:#60594e;margin-top:1.65em}
+.scarcity33{background:#201e1a;color:var(--paper);padding:clamp(4rem,8vw,10rem) 0}
+.scarcity33>div{grid-template-columns:1.22fr 1fr}
+.scarcity33 img{aspect-ratio:1.18;height:auto}
+@media(max-width:800px){
+ .section33,.volume33,.scarcity33>div{display:flex;flex-direction:column;align-items:stretch;gap:3rem}
+ .section33 h1{font-size:9.1vw}
+ .section33{padding-bottom:4rem}
+ .buildings33{gap:4%}
+ .buildings33 figcaption{font-size:.82rem}
+ .choose33{gap:2%;font-size:.94rem}
+ .volume33{padding-block:4.5rem;gap:1rem}
+ .volume33 .drawing33{margin-top:-1.25rem}
+ .key33{font-size:.83rem}
+ .scarcity33 img{aspect-ratio:1.45}
+ .economics33 .turn5 strong{font-size:4.65vw}
+}

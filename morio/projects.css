@@ -1,12 +1,11 @@
 /* Studies and past projects */
-.eyebrow .phase{display:inline-block;white-space:nowrap;margin-inline-start:.45em}
+.project-status{display:inline-block;text-transform:none;letter-spacing:.065em;white-space:nowrap}
 img.arch-window{--sat:.47;--warm:.09;--light:.95;--range:.96}
 img:is(.gallery-light,.above,.cinema){--sat:.57;--warm:.04;--range:.97;--light:.97}
-img:is(.nanpeidai,.street12,.gym12,.rest12,.table12,.study12,.desk12,.kitchen12){--sat:.58;--warm:.055;--range:.96;--light:.975}
-#collection .grid .item[href="#concept"] .crop{aspect-ratio:4/5}
+#collection .grid .item[href="#project-03"] .crop{aspect-ratio:4/5}
 .index12,.end12,.hd12{display:flex;align-items:center;justify-content:space-between;gap:1.5rem}
 .index12{margin:clamp(56px,7vw,120px) 0 0}
-#collection .index12 p{margin:0;width:auto;text-align:left}
+.index12,.end12{justify-content:flex-end}
 .index12 a,.end12 a{flex:none}
 #menu nav{font-size:clamp(1.5rem,min(7.35vw,4.85svh),5rem);line-height:1.32;padding:12px 0 22px}
 .folio12{width:min(88vw,1760px);margin:auto;padding-top:max(100px,12svh);display:grid;grid-template-columns:1fr min(46vw,59svh);align-items:center}
@@ -16,7 +15,7 @@ img:is(.nanpeidai,.street12,.gym12,.rest12,.table12,.study12,.desk12,.kitchen12)
 .name12 button{margin-top:6svh}
 .elevation12{display:block;cursor:zoom-in}
 .elevation12:hover{opacity:1}
-.concept img,.history12 img{height:auto}
+.project-03 img,.history12 img{height:auto}
 .window12,.pair12,.private12{display:grid;width:min(83vw,1480px);margin:clamp(94px,12vw,225px) auto;align-items:center;gap:9vw;grid-template-columns:1fr 1fr}
 .window12{grid-template-columns:1fr 1.16fr}
 .window12 p{font:1.05rem/2.3 var(--book);letter-spacing:.045em;max-width:24em;text-wrap:pretty}
@@ -67,7 +66,6 @@ img:is(.nanpeidai,.street12,.gym12,.rest12,.table12,.study12,.desk12,.kitchen12)
  .night12 figure:last-child{width:100%}
  .private12 figure:first-child{width:84%;align-self:flex-start}
  .index12,.end12{flex-direction:column;text-align:center;gap:24px}
- #collection .index12 p{text-align:center}
  .end12{margin-bottom:74px}
  .work figcaption{font-size:.675rem}
 }
@@ -75,3 +73,30 @@ img:is(.nanpeidai,.street12,.gym12,.rest12,.table12,.study12,.desk12,.kitchen12)
 
 
 @media(max-width:760px){.hd12{align-items:center}.hd12 button{flex:none}.hd12 h1{max-width:6em}}
+
+/* The colour plates use the original files throughout, including the enlarged views. */
+.history12 img,.photobook img,#viewer.archive-colour img{filter:none}
+.work .eyebrow,.grid .eyebrow,.next .eyebrow,.title .eyebrow{white-space:nowrap}
+.name12 p:lang(en){letter-spacing:.01em}
+.project-01 .opening video{object-position:50% center}
+.facade19{width:min(60vw,63svh,1083px);margin-inline:auto}
+.facade19 img,.park19 img,.project-04 img{height:auto}
+.park19,.salon19,.evening19{display:grid;align-items:start;grid-template-columns:1.2fr 1fr;gap:7vw;width:min(87vw,1800px);margin:var(--space) auto}
+.park19 figure+figure{margin-top:13vw}
+.salon19{grid-template-columns:1fr 1.6fr}
+.salon19 figure+figure{align-self:end;margin-bottom:3vw}
+.evening19{width:100%;margin-bottom:0;grid-template-columns:1fr 1fr;padding:9vw 7vw;background:#171614;color:var(--paper)}
+.evening19 figure+figure{margin-top:17vw}
+.passage19 .elevation12 figcaption{display:none}
+#collection .grid .item[href="#project-04"] .crop{aspect-ratio:1200/903}
+@media(max-width:760px),(max-aspect-ratio:1/1){
+ .facade19{width:min(87vw,62svh)}
+ .park19,.salon19,.evening19{display:flex;flex-direction:column;gap:68px}
+ .park19 figure+figure,.salon19 figure+figure,.evening19 figure+figure{margin:0;align-self:flex-end}
+ .park19 figure:first-child,.evening19 figure:first-child{width:86%}
+ .salon19 figure:first-child{width:76%}
+ .evening19{padding:80px 6vw}
+ .grid .item .eyebrow,.work .eyebrow,.cover .title .eyebrow{font-size:.66rem;letter-spacing:.12em}
+ .project-01 .opening{height:64svh}
+ .project-04 .elevation12{width:min(84vw,50svh)}
+}

@@ -1,4 +1,5 @@
-/* Keep the cover's bottom row balanced. Elsewhere, keep sound with navigation. */
+/* The homepage uses a single control at a time. */
+[data-audio][hidden]{display:none!important}
 .hours9 .edge7 [data-audio]:not([hidden]){
  grid-column:1;justify-self:start;justify-content:flex-start;
  font:400 .75rem/1.4 var(--ui);letter-spacing:.15em;text-transform:uppercase;
@@ -10,5 +11,5 @@ body:has(.hours9,.cover) #bar:not(.scrolled) [data-audio]{display:none}
  .hours9 .edge7 [data-audio]:not([hidden]){font-size:.65rem;letter-spacing:.115em}
  #bar [data-audio]{font-size:.75rem}
  #bar nav:last-child a{display:none}
- body:has(.hours9,.cover) #bar:not(.scrolled) nav:last-child a{display:block}
+ body:has(.hours9,.cover) #bar:not(.scrolled) nav:last-child a[href="#contact"]{display:block}
 }

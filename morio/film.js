@@ -1,15 +1,15 @@
-// One silent cover and a separate project film, each with independent portrait framing.
+// One silent cover and a separate project film, with an interior shot for both project formats.
 const upright7=matchMedia('(max-aspect-ratio: 4/5)')
 const gentle7=matchMedia('(prefers-reduced-motion: reduce)')
 let stop7=null,manual7=null
 function reel7(work=false){
- return `<section class="hero film7 ${work?'opening':'hours9'}" aria-label="${work?'Jingumae 4':'MORIO'}">
+ return `<section class="hero film7 ${work?'opening':'hours9'}" aria-label="${work?'Project 01':'MORIO'}">
  <video muted playsinline loop disablepictureinpicture preload="none" aria-hidden="true"></video>
  ${work?'':'<div class="motto7"><h1 lang="en">Time is my <em>canvas.</em></h1></div>'}
  <div class="edge7">
  ${work?'':score.button()}
- <a href="#collection">Collection</a>
- ${work?'<button class="gallery9" data-image="1">Gallery</button>':''}
+ ${work?'<a href="#collection">Collection</a>':'<a href="#producing">MORIO Producing</a>'}
+ ${work?'<button class="gallery9" data-image="0">Gallery</button>':''}
  <button type="button" data-play7 aria-label="${t('映像を再生','Play film','播放影片')}"><span aria-hidden="true"></span></button>
  </div></section>`
 }
@@ -31,12 +31,12 @@ function attach7(){
   if(cover)root.classList.toggle('last9',video.currentTime>=14.95&&video.currentTime<17.71)
  }
  const sync=()=>{
-  if(retired||!visible||paused||document.hidden){video.pause();display();return}
+  if(retired||!visible||paused||document.hidden||document.querySelector('#cinema21[open]')){video.pause();display();return}
   video.muted=true
   video.play().catch(()=>{if(!retired)display()})
  }
  const select=()=>{
-  const film=cover?(upright7.matches?'hours-tall':'hours'):(upright7.matches?'lantern':'sunroom')
+  const film=cover?(upright7.matches?'hours-tall':'hours'):'sunroom'
   video.poster='media/'+film+'.jpg'
   video.src='media/'+film+'.mp4'
   video.muted=true

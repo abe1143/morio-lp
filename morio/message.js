@@ -19,5 +19,5 @@ function message14(){
  <h1 class="serif">${set(producerLetter.title)}</h1></div>
  <div class="body14">${producerLetter.paragraphs.map(s=>`<p>${set(s)}</p>`).join('')}
  <div class="signed14" lang="en">${producerName}</div></div>
- </article><nav class="turn5"><a href="#producer" class="line">Producer</a><a href="#manifesto"><span class="eyebrow">2017</span><strong>Manifesto</strong><small lang="ja">不動産イノベーション宣言</small></a></nav>`
+ </article><nav class="turn5"><a href="#producer" class="line">Producer</a><a href="#manifesto"><span class="eyebrow">2017</span><strong>Manifesto</strong></a></nav>`
 }

@@ -1,7 +1,8 @@
-﻿const sequence={photos:['rhythm','fold','arch-window','gate','arcway','library','pendants','quiet','morning','cinema','passing','afternoon'],captions:['Rhythm','Fold','Arches','Threshold','Arcades of light','Study','Evening','Daybreak','Morning','Projection','Passage','Afternoon']}
+const sequence={photos:['gate','desk12','table12','library','passing'],captions:['Threshold','Garden','Table','Study','Passage']}
 const special=['manifesto','the-stump','kiyomizu','in-passing','altv','project-archive','message']
 const isBook=x=>/^manifesto-[0-6]$/.test(x)
-const titles=()=>['不動産イノベーション宣言','THE STUMP',t('清水寺の家賃は、誰が受け取るのか。','Who collects the rent on Kiyomizu?','谁在收取清水寺的租金？'),'In Passing','ALTV · Asset Lifetime Value','Project Archive','Producer’s Message']
+const kyotoTitle="Who Collects the Rent on Kiyomizu?"
+const titles=()=>['不動産イノベーション宣言','THE STUMP',kyotoTitle,'In Passing','ALTV · Asset Lifetime Value','Project Archive','Producer’s Message']
 const numeral=['序','一','二','三','四','五','結']
 let mark,large=false
 try{mark=JSON.parse(localStorage.morioReading||'null');large=localStorage.morioSize==='large'}catch{}
@@ -25,7 +26,7 @@ function chapter(i){
  return `<article lang="ja" class="reader ${large?'large':''}" data-chapter="${i}"><div class="chapter-head"><span>${c.heads.length>1?c.heads[0]:'森田夏光　　2017'}</span><h1>${c.heads.at(-1)}</h1></div>
  <div class="readbar"><a href="#manifesto">目次</a><button data-index>この章の見出し</button><button data-size aria-pressed="${large}">文字 ${large?'大':'標準'}</button><i></i></div>
  <div class="copy">${c.paras.map(format).join('')}</div>
- <nav class="endnav">${link('manifesto','目次')}${i<6?link(cid(i+1),manuscript[i+1].heads[0]):link('approach',t('プロデュースの本質','The Essence of Producing','策划的本质'))}</nav></article>`
+ <nav class="endnav">${link('manifesto','目次')}${i<6?link(cid(i+1),manuscript[i+1].heads[0]):link('producing','MORIO Producing')}</nav></article>`
 }
 function headings(){
  const c=manuscript[Number($('.reader').dataset.chapter)]
@@ -69,14 +70,12 @@ function plates(){
  const frame=i=>`<button class="frame" data-image="${i}" aria-label="${sequence.captions[i]}">${picture(sequence.photos[i],sequence.captions[i],i===0)}</button>`
  return `<article class="photobook"><div class="f-head"><span class="eyebrow">Visual Essay</span><h1>In Passing</h1></div>
  ${frame(0)}
- <div class="f-pair">${frame(1)}${frame(2)}</div><div class="f-solo">${frame(3)}</div>
- <div class="f-night">${frame(4)}${frame(5)}${frame(6)}</div>
- <div class="f-dawn">${frame(7)}</div><div class="f-pair low">${frame(8)}${frame(9)}</div>
- <div class="f-last">${frame(10)}${frame(11)}</div><div class="f-end"><p>${rendering()}</p>${link('collection','Collection')}</div></article>`
+ <div class="f-pair">${frame(1)}${frame(2)}</div>
+ <div class="f-last">${frame(3)}${frame(4)}</div><div class="f-end">${link('collection','Collection')}</div></article>`
 }
 function temple(hero=false){
- const name=t('清水寺の家賃は、<br>誰が受け取るのか。','Who collects the rent<br>on Kiyomizu?','谁在收取<br>清水寺的租金？')
- const inner=`<div class="crop">${picture('plate-kiyomizu',t('清水寺のイメージ','Kiyomizu, imagined','清水寺意象'),hero)}</div><div><span class="eyebrow">Journal &nbsp; / &nbsp; Kyoto</span>${hero?`<h1 class="serif">${name}</h1>`:`<h3 class="serif">${name}</h3><span class="line">${t('コラムを読む','Read the essay','阅读专栏')}</span>`}</div>`
+ const name=kyotoTitle
+ const inner=`<div class="crop">${picture('plate-kiyomizu',t('清水寺のイメージ','Kiyomizu, imagined','清水寺意象'),hero)}</div><div><span class="eyebrow">Journal &nbsp; / &nbsp; Kyoto</span>${hero?`<h1 class="serif" lang="en">${name}</h1>`:`<h3 class="serif" lang="en">${name}</h3><span class="line">Read the essay</span>`}</div>`
  return hero?`<section class="feature">${inner}</section>`:`<a class="feature" href="#kiyomizu">${inner}</a>`
 }
 function ending(id,title){return `<div class="close-essay"><nav>${link('journal','Journal')}${link(id,title)}</nav></div>`}
@@ -87,22 +86,5 @@ function kyoto(){
  ["不動産をやっていると、つい大家の側から考える。駅から何分、一日に何人通る、坪いくらなら貸せる。僕も土地を買うときには同じ計算をする。", "In property we tend to take the landlord’s view. Minutes from the station, people passing each day, rent per square metre. I do the same sums when I buy land.", "做房地产，习惯站在房东那边想。离车站几分钟，每天多少人经过，每坪能收多少租金。我买地时也算这笔账。"],
  ["でも、僕が一棟つくったあと、隣の大家さんまで賃料を上げられたとしたら。その分は、うちの事業収支には一行も出てこない。", "Suppose I put up a building and the owner next door can raise the rent. There is no line for that on my project’s accounts.", "可要是我盖了一栋楼，隔壁的房东也能因此提高租金，这笔收益在我的项目账上却一行都找不到。"],
  ["そこを一度、勘定に入れてみたい。", "I would like to see the accounts with that line in them.", "我想试着把这笔账也算进去。"])}
- <div class="post5"><nav>${link('altv-kyoto',t('清水寺の試算','Explore ALTV in Kyoto','模拟清水寺 ALTV'))}${link('the-stump','The Stump')}</nav></div></div></article>`
-}
-function tower(hero=false){
- const label=`<span class="eyebrow">Opus I &nbsp; / &nbsp; Tokyo</span>${hero?'<h1>The Stump</h1>':'<h2>The Stump</h2>'}`
- return hero?`<section class="draft"><div>${label}</div><a class="study" href="media/study.webp" target="_blank" rel="noopener">${study()}</a></section>`:`<section id="vision"><a href="#the-stump">${study()}<div>${label}<span class="line">${t('ドローイングを見る','View drawing','查看手稿')}</span></div></a></section>`
-}
-function stump(){
- return `<article class="stump">${tower(true)}<div class="longform">
- ${pText(
- ["高さ三百メートルに、三十階。", "Three hundred metres. Thirty floors.", "三百米，三十层。"],
- ["千年先の間取りまで決めておく気はない。ただ、あとで天井をもう一メートル上げたいと言われても、それだけは難しい。", "I have no wish to decide how someone will arrange a home a thousand years from now. But if they want another metre above their heads, it will be a little late to ask.", "我无意替一千年后的人决定户型。只是到那时，如果想把天花板再抬高一米，就很难了。"],
- ["だから、階高を十メートルとした。", "So I have allowed ten metres between floors.", "因此，我把层高定为十米。"])}
- <dl class="dimensions14">
- <div><dt>${t('階高','Floor to floor','层高')}</dt><dd>10 m</dd></div>
- <div><dt>${t('天井高','Ceiling height','净高')}</dt><dd>9 m</dd></div>
- <div><dt>${t('各階一邸','One residence per floor','每层一户')}</dt><dd>3,000 m²</dd></div>
- </dl><p class="status">${t('東京構想　計画値','Tokyo · Concept dimensions','东京构想　规划数值')}</p>
- <div class="post5"><nav>${link('altv','ALTV')}${link('philosophy','Philosophy')}</nav></div></div></article>`
+ <div class="post5"><nav>${link('altv-kyoto','ALTV in Kyoto')}${link('the-stump','The Stump')}</nav></div></div></article>`
 }

@@ -1,9 +1,9 @@
-﻿html,body{overflow-x:clip}
+html,body{overflow-x:clip}
 .logo{display:flex;align-items:center;justify-content:center;padding:0;min-height:44px;width:clamp(126px,11.35vw,188px)}
 .logo span{width:100%;aspect-ratio:7.05;display:block;background:currentColor;-webkit-mask:url("media/morio.webp") 48.85% 49%/130% auto no-repeat;mask:url("media/morio.webp") 48.85% 49%/130% auto no-repeat;mask-mode:luminance}
 header:not(.scrolled,.solid) .logo,.foot .logo,.mhead .logo{color:#fcf6ed}
 #menu nav{font-size:clamp(1.7rem,min(8vw,5.45svh),6rem);line-height:1.38}
-.feature,#vision>a,.draft,.titlepage,.close-essay nav,.endnav,.readbar{display:flex;align-items:center;justify-content:space-between}
+.feature,#vision>.spread21,.draft,.titlepage,.close-essay nav,.endnav,.readbar{display:flex;align-items:center;justify-content:space-between}
 .feature{gap:8vw}
 .feature>div:first-child{width:46%;flex:none}
 .feature>div:last-child{flex:1}
@@ -24,9 +24,9 @@ a.feature:hover .crop img{transform:scale(1.03)}
 .close-essay .signature{font-size:1.25rem}
 .close-essay nav,.endnav{border-top:1px solid #8885;margin-top:76px;padding-top:30px}
 #vision,.ink header,.stump{background:#000;color:#fcf6ed}
-#vision>a,.draft{width:84%;max-width:1700px;margin:auto;padding:7vw 0}
+#vision>.spread21,.draft{width:84%;max-width:1700px;margin:auto;padding:7vw 0}
 #vision img{width:44%;max-height:78svh;object-fit:contain}
-#vision>a>div{width:47%}
+#vision>.spread21>div{width:47%}
 #vision h2,.draft h1{font-size:min(5.4vw,8rem);margin:25px 0}
 .draft{padding:110px 0 32px;min-height:100svh}
 .draft .study{width:48%}
@@ -90,14 +90,13 @@ a.feature:hover .crop img{transform:scale(1.03)}
 .f-pair.low{margin-top:var(--space);width:89%;gap:6vw;grid-template-columns:1.12fr 1fr}
 .f-last button:first-child{width:83%;margin:0 auto 7vw}
 .f-end{padding:8vw 0}
-.f-end p{font-size:.8125rem;letter-spacing:.04em;margin:24px 0 42px}
 @media(max-width:1000px){header nav a[href="#journal"]{display:none}}
 @media(max-width:760px){
  .logo{width:112px}
  .foot .logo{width:20vw;flex:none}
  .foot{gap:4vw}
- .feature,.titlepage,.draft,#vision>a{flex-direction:column;gap:0}
- .feature>div:first-child,.kyoto-essay .feature,#vision>a>div,.inventory{width:100%}
+ .feature,.titlepage,.draft,#vision>.spread21{flex-direction:column;gap:0}
+ .feature>div:first-child,.kyoto-essay .feature,#vision>.spread21>div,.inventory{width:100%}
  .feature>div:last-child{text-align:center;padding-top:42px}
  .feature .serif{font-size:6.55vw;margin:.92em 0}
  .feature .crop{aspect-ratio:1.03}
@@ -106,7 +105,7 @@ a.feature:hover .crop img{transform:scale(1.03)}
  .kyoto-essay .feature .serif{font-size:7vw}
  .longform{width:85%}
  .longform p,.draft p,#vision p{font-size:1rem;letter-spacing:.04em}
- #vision>a{padding:80px 0;text-align:center}
+ #vision>.spread21{padding:80px 0;text-align:center}
  #vision img{width:75%;margin-bottom:50px}
  #vision h2,.draft h1{font-size:10.7vw;margin:20px 0}
  .draft{justify-content:center;min-height:auto;padding-top:115px;gap:26px;text-align:center}
